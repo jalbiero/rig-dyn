@@ -1,17 +1,21 @@
 [package]
 name = "rig-dyn"
-authors = ["Gustavo Widman <admin@r3dlust.com>", "Andrei Velikoredchanin <andy@andyhost.world>"]
+authors = [
+    "Gustavo Widman <admin@r3dlust.com>", 
+    "Andrei Velikoredchanin <andy@andyhost.world>",
+    "Javier Albiero, https://github.com/jalbiero"
+]
 license = "MIT"
 description = "A dynamic client-provider abstraction framework for Rust applications on top of rig-core"
 repository = "https://github.com/GustavoWidman/rig-dyn"
 homepage = "https://github.com/GustavoWidman/rig-dyn"
-version = "1.0.4"
+version = "1.0.4" # TODO This should be in sync with rig version (due to latests rig disruptive changes)
 edition = "2024"
 
 [dependencies]
 serde_plain = { version = "1.0.2", optional = true }
-anyhow = "1.0.104"
-serde = { version = "1.0.229", optional = true, features = ["derive"] }
+anyhow = "1.0.105"
+serde = { version = "1.0.230", optional = true, features = ["derive"] }
 rig = "0.41.0"
 async-trait = "0.1.92"
 
@@ -20,6 +24,6 @@ default =  ["dep:serde"]
 serde = ["dep:serde", "dep:serde_plain"]
 
 [dev-dependencies]
-tokio = { version = "1.53.1", features = ["full"] }
+tokio = { version = "1.54.2", features = ["full"] }
 rig-dyn = { path = ".", features = ["serde"] }
 serde_plain = "1.0.2"

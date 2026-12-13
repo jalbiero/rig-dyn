@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.4](https://github.com/jalbiero/rig-dyn/compare/v1.0.3...v1.0.4) - 2026-12-13 
+
+- Update to Rig v0.41.0
+
+### Notes
+
+1. There is an [open PR](https://github.com/GustavoWidman/rig-dyn/pull/9) in the orginal repository, but it seems it is abandoned. That's why this release will be merged in the forked repository. 
+2. Rig is under heavy refactorings which complicates a lot the update of this library, that's why this is only updated to Rig v0.41.0.
+
 ## [1.0.3](https://github.com/GustavoWidman/rig-dyn/compare/v1.0.2...v1.0.3) - 2026-05-28
 
 ### Other
